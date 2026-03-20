@@ -1,0 +1,22 @@
+{
+  "job_id": "19e4fcc4-5a00-4eca-bb67-ea6e7984b829",
+  "run_id": "509855dc-77cf-4578-ab3a-a12bc8ef287d",
+  "title": "AI fallback verification run",
+  "repository": "https://github.com/Mridul009/lister.git",
+  "base_branch": "main",
+  "workspace": "/tmp/axle-worker/19e4fcc4-5a00-4eca-bb67-ea6e7984b829/509855dc-77cf-4578-ab3a-a12bc8ef287d",
+  "checkout_source": "https://github.com/Mridul009/lister.git",
+  "file_count": 60,
+  "generated_files": [
+    "AXLE_AGENT_PLAN.md",
+    "AXLE_AGENT_RESULT.md",
+    "AXLE_AGENT_DIFF.patch"
+  ],
+  "execution_summary": {
+    "requested_mode": "ai_assisted",
+    "effective_mode": "deterministic",
+    "message": "AI-assisted mode was requested, but the run fell back to deterministic mode.",
+    "fallback_reason": "No OpenAI configuration was available from the backend or environment.",
+    "changed_files": []
+  }
+}

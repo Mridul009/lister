@@ -1,0 +1,22 @@
+{
+  "job_id": "cfb0ec21-a32a-4fc7-b343-0b15772110cc",
+  "run_id": "8a30dd9d-5a0c-4c8e-8e64-9afb033edbc3",
+  "title": "AI run after OpenRouter routing patch",
+  "repository": "https://github.com/Mridul009/lister.git",
+  "base_branch": "main",
+  "workspace": "/tmp/axle-worker/cfb0ec21-a32a-4fc7-b343-0b15772110cc/8a30dd9d-5a0c-4c8e-8e64-9afb033edbc3",
+  "checkout_source": "https://github.com/Mridul009/lister.git",
+  "file_count": 60,
+  "generated_files": [
+    "AXLE_AGENT_PLAN.md",
+    "AXLE_AGENT_RESULT.md",
+    "AXLE_AGENT_DIFF.patch"
+  ],
+  "execution_summary": {
+    "requested_mode": "ai_assisted",
+    "effective_mode": "deterministic",
+    "message": "AI-assisted mode was requested, but the run fell back to deterministic mode.",
+    "fallback_reason": "AI edit pass failed: OpenRouter chat/completions failed first (chat/completions failed with status 402: This request requires more credits, or fewer max_tokens. You requested up to 65536 tokens, but can only afford 20000. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account); responses fallback also failed (Responses API failed with status 402: This request requires more credits, or fewer max_tokens. You requested up to 65536 tokens, but can only afford 20000. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account).",
+    "changed_files": []
+  }
+}

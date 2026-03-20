@@ -1,0 +1,12 @@
+$ ls
+
+AXLE_AGENT_PLAN.md
+AXLE_AGENT_RESULT.md
+AXLE_RUN_METADATA.json
+LICENSE
+README.md
+db.sqlite3
+manage.py
+staticfiles
+todoApp
+todos

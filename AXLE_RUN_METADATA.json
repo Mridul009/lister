@@ -1,0 +1,22 @@
+{
+  "job_id": "0e9911cf-dc4d-4c5d-830f-473d4db21ed6",
+  "run_id": "a79f8340-d7f5-4b42-8e35-1a2505ec2fab",
+  "title": "AI run with gpt-5-mini",
+  "repository": "https://github.com/Mridul009/lister.git",
+  "base_branch": "main",
+  "workspace": "/tmp/axle-worker/0e9911cf-dc4d-4c5d-830f-473d4db21ed6/a79f8340-d7f5-4b42-8e35-1a2505ec2fab",
+  "checkout_source": "https://github.com/Mridul009/lister.git",
+  "file_count": 60,
+  "generated_files": [
+    "AXLE_AGENT_PLAN.md",
+    "AXLE_AGENT_RESULT.md",
+    "AXLE_AGENT_DIFF.patch"
+  ],
+  "execution_summary": {
+    "requested_mode": "ai_assisted",
+    "effective_mode": "deterministic",
+    "message": "AI-assisted mode was requested, but the run fell back to deterministic mode.",
+    "fallback_reason": "AI edit pass failed: Responses API failed with status 402.",
+    "changed_files": []
+  }
+}

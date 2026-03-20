@@ -1,0 +1,13 @@
+{
+  "job_id": "41b7a2f7-0984-421b-8fa7-352d7bb32826",
+  "title": "Full GitHub MVP test run after worker patch",
+  "repository": "https://github.com/Mridul009/lister.git",
+  "base_branch": "main",
+  "workspace": "/tmp/axle-worker/41b7a2f7-0984-421b-8fa7-352d7bb32826",
+  "checkout_source": "https://github.com/Mridul009/lister.git",
+  "file_count": 60,
+  "generated_files": [
+    "AXLE_AGENT_PLAN.md",
+    "AXLE_AGENT_RESULT.md"
+  ]
+}

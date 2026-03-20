@@ -1,0 +1,22 @@
+{
+  "job_id": "da38727c-1da8-45d4-8265-8c2a8594a20c",
+  "run_id": "1ba05eaa-52bb-45a4-9732-24dadfaaa6e8",
+  "title": "cicd pipe line ",
+  "repository": "https://github.com/Mridul009/lister.git",
+  "base_branch": "main",
+  "workspace": "/tmp/axle-worker/da38727c-1da8-45d4-8265-8c2a8594a20c/1ba05eaa-52bb-45a4-9732-24dadfaaa6e8",
+  "checkout_source": "https://github.com/Mridul009/lister.git",
+  "file_count": 60,
+  "generated_files": [
+    "AXLE_AGENT_PLAN.md",
+    "AXLE_AGENT_RESULT.md",
+    "AXLE_AGENT_DIFF.patch"
+  ],
+  "execution_summary": {
+    "requested_mode": "ai_assisted",
+    "effective_mode": "deterministic",
+    "message": "AI-assisted mode was requested, but the run fell back to deterministic mode.",
+    "fallback_reason": "AI edit pass failed: OpenRouter chat/completions failed first (chat/completions failed with status 402: This request requires more credits, or fewer max_tokens. You requested up to 65536 tokens, but can only afford 20000. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account); responses fallback also failed (Responses API failed with status 402: This request requires more credits, or fewer max_tokens. You requested up to 65536 tokens, but can only afford 20000. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account).",
+    "changed_files": []
+  }
+}

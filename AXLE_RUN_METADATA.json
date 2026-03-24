@@ -1,0 +1,21 @@
+{
+  "job_id": "1c508bc3-74b2-41b9-8339-0a262203c2c2",
+  "run_id": "eb4c2829-ccd0-442e-89af-da6b08a87dde",
+  "title": "Open an AI-assisted PR against the connected repo",
+  "repository": "https://github.com/Mridul009/lister.git",
+  "base_branch": "main",
+  "workspace": "/tmp/axle-worker/1c508bc3-74b2-41b9-8339-0a262203c2c2/eb4c2829-ccd0-442e-89af-da6b08a87dde",
+  "checkout_source": "https://github.com/Mridul009/lister.git",
+  "file_count": 60,
+  "generated_files": [
+    "AXLE_AGENT_PLAN.md",
+    "AXLE_AGENT_RESULT.md",
+    "AXLE_AGENT_DIFF.patch"
+  ],
+  "execution_summary": {
+    "requested_mode": "deterministic",
+    "effective_mode": "deterministic",
+    "message": "Deterministic execution completed.",
+    "changed_files": []
+  }
+}

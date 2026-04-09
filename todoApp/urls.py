@@ -22,6 +22,8 @@ from . import settings, views
 urlpatterns = [
     path('todos/', include('todos.urls')),
     path('admin/', admin.site.urls),
-    path('', views.index)
+    path('', views.index),
+    # Cloudflare public webhook endpoint for testing
+    path('webhook/cloudflare/', views.cloudflare_webhook, name='cloudflare_webhook'),
 ] + static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
 urlpatterns += staticfiles_urlpatterns()

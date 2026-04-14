@@ -127,3 +127,6 @@ STATIC_URL = '/static/'
 STATICFILES_DIRS = (
     os.path.join(BASE_DIR, 'staticfiles'),
 )
+
+# Set default primary key field type to silence system check warnings on recent Django versions
+DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'

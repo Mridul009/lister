@@ -1,7 +1,7 @@
 {% extends 'todos/base.html' %}
 
 {% block title %}
-<title>Todo list</title>
+<title>Todo List</title>
 {% endblock %}
 
 {% block content %}
@@ -29,7 +29,7 @@
           </div>
           <div class="col-md-6">
             <button type="submit" name="submit" class="btn btn-outline-primary">
-              Add
+              Add Todo
             </button>
           </div>
         </div>
@@ -48,10 +48,10 @@
             {% csrf_token %}
             <input type="checkbox" name="isCompleted" onchange="this.form.submit()" {% if todo.isCompleted %} checked
               {% endif %} class="todo-status-checkbox"
-              title="{% if not todo.isCompleted %} mark as done {% else %} mark undone {% endif %}">
+              title="{% if not todo.isCompleted %}Mark as done{% else %}Mark as undone{% endif %}">
           </form>
           {{ todo.title }}
-          <a href="{% url 'todos:delete' todo.id %}" title="Delete">
+          <a href="{% url 'todos:delete' todo.id %}" title="Delete Todo">
             <i class="far fa-trash-alt"></i>
           </a>
         </div>

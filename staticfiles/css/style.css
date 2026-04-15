@@ -1,5 +1,6 @@
 .page-header {
-  margin-top: 30px;
+  /* Provide comfortable spacing above and below heading elements */
+  margin: 30px 0 12px;
 }
 
 .fa-trash-alt {

@@ -1,7 +1,7 @@
 {% extends 'todos/base.html' %}
 
 {% block title %}
-<title>Todo list</title>
+<title>Tasks — Todo App</title>
 {% endblock %}
 
 {% block content %}
@@ -12,8 +12,9 @@
     <div class="offset-md-2 col-lg-9">
       <div class="page-header">
         <h1>
-          Todo List
+          Your Tasks
         </h1>
+        <p class="lead">Keep track of what you need to do. Add a task to get started.</p>
       </div>
     </div>
   </div>
@@ -25,11 +26,11 @@
         {% csrf_token %}
         <div class="form-row">
           <div class="col-md-6">
-            <input type="text" class="form-control" name="title" placeholder="Do laundry" required>
+            <input type="text" class="form-control" name="title" placeholder="e.g., Do laundry" required aria-label="New task title">
           </div>
           <div class="col-md-6">
             <button type="submit" name="submit" class="btn btn-outline-primary">
-              Add
+              Add task
             </button>
           </div>
         </div>
@@ -42,20 +43,27 @@
   <div class="row">
     <div class="offset-md-2 col-lg-6">
       <div class="list-group">
+        {% if todo_list %}
         {% for todo in todo_list %}
         <div class="list-group-item {% if todo.isCompleted %} todo-complete {% endif %}">
           <form style="display: inline;" method="post" action="{% url 'todos:update' todo.id %}">
             {% csrf_token %}
             <input type="checkbox" name="isCompleted" onchange="this.form.submit()" {% if todo.isCompleted %} checked
               {% endif %} class="todo-status-checkbox"
-              title="{% if not todo.isCompleted %} mark as done {% else %} mark undone {% endif %}">
+              title="{% if not todo.isCompleted %} mark as done {% else %} mark undone {% endif %}" aria-label="Toggle task completion">
           </form>
           {{ todo.title }}
-          <a href="{% url 'todos:delete' todo.id %}" title="Delete">
+          <a href="{% url 'todos:delete' todo.id %}" title="Delete" aria-label="Delete task">
             <i class="far fa-trash-alt"></i>
+            <span class="sr-only">Delete</span>
           </a>
         </div>
         {% endfor %}
+        {% else %}
+        <div class="list-group-item">
+          <em>No tasks yet. Add your first task using the form above.</em>
+        </div>
+        {% endif %}
       </div>
     </div>
   </div>

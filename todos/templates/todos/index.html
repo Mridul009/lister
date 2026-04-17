@@ -14,6 +14,7 @@
         <h1>
           Todo List
         </h1>
+        <p class="text-muted">You have <strong>{{ todo_list|length }}</strong> task{% if todo_list|length != 1 %}s{% endif %}.</p>
       </div>
     </div>
   </div>
@@ -24,12 +25,12 @@
       <form method="post" action="{% url 'todos:add' %}">
         {% csrf_token %}
         <div class="form-row">
-          <div class="col-md-6">
-            <input type="text" class="form-control" name="title" placeholder="Do laundry" required>
+          <div class="col-md-8">
+            <input type="text" class="form-control" name="title" placeholder="e.g. Do laundry" required>
           </div>
-          <div class="col-md-6">
-            <button type="submit" name="submit" class="btn btn-outline-primary">
-              Add
+          <div class="col-md-4">
+            <button type="submit" name="submit" class="btn btn-primary btn-block">
+              Add Task
             </button>
           </div>
         </div>
@@ -42,20 +43,31 @@
   <div class="row">
     <div class="offset-md-2 col-lg-6">
       <div class="list-group">
-        {% for todo in todo_list %}
-        <div class="list-group-item {% if todo.isCompleted %} todo-complete {% endif %}">
-          <form style="display: inline;" method="post" action="{% url 'todos:update' todo.id %}">
-            {% csrf_token %}
-            <input type="checkbox" name="isCompleted" onchange="this.form.submit()" {% if todo.isCompleted %} checked
-              {% endif %} class="todo-status-checkbox"
-              title="{% if not todo.isCompleted %} mark as done {% else %} mark undone {% endif %}">
-          </form>
-          {{ todo.title }}
-          <a href="{% url 'todos:delete' todo.id %}" title="Delete">
-            <i class="far fa-trash-alt"></i>
-          </a>
-        </div>
-        {% endfor %}
+        {% if todo_list %}
+          {% for todo in todo_list %}
+          <div class="list-group-item todo-item {% if todo.isCompleted %} todo-complete {% endif %}">
+            <div class="todo-left">
+              <form style="display: inline;" method="post" action="{% url 'todos:update' todo.id %}">
+                {% csrf_token %}
+                <input type="checkbox" name="isCompleted" onchange="this.form.submit()" {% if todo.isCompleted %} checked {% endif %} class="todo-status-checkbox" title="{% if not todo.isCompleted %} mark as done {% else %} mark undone {% endif %}">
+              </form>
+            </div>
+
+            <div class="todo-details">
+              <div class="todo-title">{{ todo.title }}</div>
+              <div class="todo-meta"><small class="text-muted">Created: {{ todo.created_at|date:"M j, Y H:i" }}{% if todo.update_at and todo.update_at != todo.created_at %} • Updated: {{ todo.update_at|date:"M j, Y H:i" }}{% endif %}</small></div>
+            </div>
+
+            <div class="todo-right">
+              <a href="{% url 'todos:delete' todo.id %}" title="Delete" class="todo-delete">
+                <i class="far fa-trash-alt"></i>
+              </a>
+            </div>
+          </div>
+          {% endfor %}
+        {% else %}
+          <div class="alert alert-light" role="alert">No tasks yet. Add your first task above.</div>
+        {% endif %}
       </div>
     </div>
   </div>

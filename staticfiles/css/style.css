@@ -16,3 +16,41 @@
   cursor: pointer;
   margin-right: 10px;
 }
+
+/* New styles for clearer task layout */
+.list-group-item.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+}
+
+.todo-left {
+  display: flex;
+  align-items: center;
+  margin-right: 12px;
+}
+
+.todo-details {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.todo-title {
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.todo-meta {
+  margin-top: 4px;
+}
+
+.todo-right {
+  margin-left: 12px;
+}
+
+.todo-delete .fa-trash-alt {
+  float: none;
+}

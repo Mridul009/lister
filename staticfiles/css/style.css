@@ -1,5 +1,27 @@
 .page-header {
   margin-top: 30px;
+  /* Emphasized header styling */
+  padding: 18px 20px;
+  background: linear-gradient(90deg, #f8f9fa 0%, #e9ecef 100%);
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  border-left: 4px solid #007bff; /* accent color */
+  display: flex;
+  align-items: center;
+}
+
+.page-header h1 {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #343a40;
+  letter-spacing: 0.5px;
+}
+
+@media (max-width: 576px) {
+  .page-header h1 {
+    font-size: 1.4rem;
+  }
 }
 
 .fa-trash-alt {

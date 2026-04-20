@@ -127,3 +127,6 @@ STATIC_URL = '/static/'
 STATICFILES_DIRS = (
     os.path.join(BASE_DIR, 'staticfiles'),
 )
+
+# Set default auto field to silence Django 3.2+ system checks
+DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
